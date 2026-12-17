@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policies: Android App Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='16,2 28,9 28,23 16,30 4,23 4,9' fill='%23F59E0B'/%3E%3Cpolygon points='16,7 23.5,11.3 23.5,20.7 16,25 8.5,20.7 8.5,11.3' fill='%2313261C'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%23FDE047'/%3E%3C/svg%3E">
+  <meta name="description" content="Privacy-first, offline-capable Android games and utility apps built with zero ads, zero tracking SDKs, and zero account walls.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink-canopy: #13261C;
+      --ink-surface: #1B3527;
+      --ink-raised: #244433;
+      --meadow-mid: #2E663D;
+      --meadow-sun: #4E9451;
+      --clover-light: #B8DE6F;
+      --honey-gold: #F59E0B;
+      --honey-bright: #FDE047;
+      --honey-deep: #B45309;
+      --cream-on-dark: #FFFDF7;
+      --mint-on-dark: #C4D7CB;
+
+      --page-bg: #FAFDFB;
+      --surface-subtle: #F0F6F2;
+      --text-primary: #13261C;
+      --text-muted: #3A5446;
+      --divider: #D6E3DB;
+      --link-emerald: #1D5A37;
+      --link-hover: #133F26;
+
+      --font-display: "Fraunces", Georgia, serif;
+      --font-body: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+      /* Strict 3-size body scale (hero H1 and navbar wordmark exempt) */
+      --text-heading: 1.5rem;
+      --text-body: 1rem;
+      --text-sm: 0.875rem;
+
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --max-w: 1120px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: var(--text-body);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.65;
+      color: var(--text-primary);
+      background-color: var(--page-bg);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--link-emerald);
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 3px;
+      transition: color 180ms var(--ease-out);
+    }
+
+    a:hover {
+      color: var(--link-hover);
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--honey-gold);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    /* Single-line compact navigation bleeding over hero */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 40;
+      background-color: transparent;
+      border-bottom: 1px solid transparent;
+      transition: background-color 200ms var(--ease-out), border-color 200ms var(--ease-out);
+    }
+
+    .site-header.is-scrolled {
+      background-color: rgba(19, 38, 28, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom-color: rgba(196, 215, 203, 0.16);
+    }
+
+    .header-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand-wordmark {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--cream-on-dark);
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand-wordmark:hover {
+      color: var(--honey-bright);
+    }
+
+    .brand-mark {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      white-space: nowrap;
+    }
+
+    .site-nav a {
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--mint-on-dark);
+      text-decoration: none;
+      transition: color 180ms var(--ease-out);
+    }
+
+    .site-nav a:hover {
+      color: var(--cream-on-dark);
+    }
+
+    /* Full-bleed opening showcase band (bleeds to y = 0, no 50/50 split) */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 82% 24%, rgba(78, 148, 81, 0.34), transparent 52%),
+        radial-gradient(circle at 68% 72%, rgba(245, 158, 11, 0.14), transparent 46%),
+        linear-gradient(135deg, var(--ink-canopy) 0%, var(--ink-surface) 58%, #214531 100%);
+      color: var(--cream-on-dark);
+      padding: 128px 24px 88px;
+    }
+
+    .hero-art {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .hero-art svg {
+      position: absolute;
+      right: -4%;
+      top: -8%;
+      width: min(640px, 68vw);
+      height: auto;
+      opacity: 0.92;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.5rem, 5.6vw, 4.35rem);
+      font-weight: 700;
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+      margin: 0 0 20px;
+      max-width: 16ch;
+      color: var(--cream-on-dark);
+    }
+
+    .hero-copy {
+      font-size: var(--text-body);
+      color: var(--mint-on-dark);
+      max-width: 52ch;
+      margin: 0 0 32px;
+    }
+
+    .cta-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 24px;
+      background-color: var(--honey-gold);
+      color: var(--ink-canopy);
+      font-size: var(--text-body);
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background-color 180ms var(--ease-out), transform 180ms var(--ease-out);
+    }
+
+    .cta-primary:hover {
+      background-color: var(--honey-bright);
+      color: var(--ink-canopy);
+      transform: translateY(-1px);
+    }
+
+    /* Main content wrapper */
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Featured Hive Defender Showcase Band */
+    .spotlight {
+      padding: 72px 0;
+      background-color: var(--surface-subtle);
+      border-bottom: 1px solid var(--divider);
+    }
+
+    .spotlight-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.85fr);
+      gap: 48px;
+      align-items: center;
+    }
+
+    .spotlight h2 {
+      font-family: var(--font-display);
+      font-size: var(--text-heading);
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin: 0 0 14px;
+      color: var(--text-primary);
+    }
+
+    .spotlight p {
+      margin: 0 0 16px;
+      max-width: 60ch;
+      color: var(--text-primary);
+    }
+
+    .spotlight .meta-line {
+      font-size: var(--text-sm);
+      color: var(--text-muted);
+      margin: 0 0 24px;
+    }
+
+    .spotlight-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 20px;
+      background-color: var(--ink-canopy);
+      color: var(--cream-on-dark);
+      font-size: var(--text-body);
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background-color 180ms var(--ease-out), transform 180ms var(--ease-out);
+    }
+
+    .spotlight-link:hover {
+      background-color: var(--meadow-mid);
+      color: var(--cream-on-dark);
+      transform: translateY(-1px);
+    }
+
+    .spotlight-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .spotlight-visual svg {
+      width: 100%;
+      max-width: 300px;
+      height: auto;
+      display: block;
+    }
+
+    /* Editorial App Directory List (whitespace + 1px dividers, zero card-in-card cages) */
+    .directory {
+      padding: 72px 0 84px;
+    }
+
+    .directory-header {
+      margin-bottom: 32px;
+      max-width: 62ch;
+    }
+
+    .directory-header h2 {
+      font-family: var(--font-display);
+      font-size: var(--text-heading);
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin: 0 0 10px;
+    }
+
+    .directory-header p {
+      margin: 0;
+      color: var(--text-muted);
+    }
+
+    .app-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--divider);
+    }
+
+    .app-row {
+      border-bottom: 1px solid var(--divider);
+    }
+
+    .app-link {
+      display: grid;
+      grid-template-columns: minmax(210px, 0.95fr) minmax(0, 1.85fr) auto;
+      gap: 16px 32px;
+      align-items: baseline;
+      padding: 26px 12px;
+      margin: 0 -12px;
+      text-decoration: none;
+      color: inherit;
+      border-radius: 6px;
+      transition: background-color 180ms var(--ease-out), transform 180ms var(--ease-out);
+    }
+
+    .app-link:hover {
+      background-color: var(--surface-subtle);
+    }
+
+    .app-link:hover .app-arrow {
+      transform: translateX(4px);
+      color: var(--link-emerald);
+    }
+
+    .app-identity h3 {
+      font-family: var(--font-display);
+      font-size: var(--text-body);
+      font-weight: 700;
+      margin: 0 0 4px;
+      color: var(--text-primary);
+    }
+
+    .app-pkg {
+      display: block;
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--text-muted);
+      word-break: break-word;
+    }
+
+    .app-desc {
+      margin: 0;
+      font-size: var(--text-body);
+      color: var(--text-primary);
+      max-width: 62ch;
+    }
+
+    .app-arrow {
+      font-size: var(--text-body);
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: transform 180ms var(--ease-out), color 180ms var(--ease-out);
+      white-space: nowrap;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--ink-canopy);
+      color: var(--mint-on-dark);
+      padding: 48px 24px;
+      font-size: var(--text-sm);
+    }
+
+    .footer-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px 32px;
+    }
+
+    .site-footer p {
+      margin: 0;
+    }
+
+    .site-footer a {
+      color: var(--honey-bright);
+    }
+
+    .site-footer a:hover {
+      color: var(--cream-on-dark);
+    }
+
+    @media (max-width: 860px) {
+      .spotlight-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .spotlight-visual {
+        justify-content: flex-start;
+      }
+
+      .spotlight-visual svg {
+        max-width: 220px;
+      }
+
+      .app-link {
+        grid-template-columns: 1fr auto;
+        gap: 8px 16px;
+      }
+
+      .app-desc {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .header-inner {
+        padding: 14px 16px;
+        gap: 10px;
+      }
+
+      .brand-wordmark {
+        font-size: 1.05rem;
+        gap: 8px;
+      }
+
+      .site-nav {
+        gap: 12px;
+      }
+
+      .hero {
+        padding: 108px 18px 68px;
+      }
+
+      .container {
+        padding: 0 18px;
+      }
+
+      .spotlight {
+        padding: 52px 0;
+      }
+
+      .directory {
+        padding: 52px 0 64px;
+      }
+
+      .site-footer {
+        padding: 36px 18px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .nav-desktop-only {
+        display: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand-wordmark" href="./">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <polygon points="16,2 28,9 28,23 16,30 4,23 4,9" fill="#F59E0B" stroke="#FDE047" stroke-width="1.5" />
+          <polygon points="16,7 23.5,11.3 23.5,20.7 16,25 8.5,20.7 8.5,11.3" fill="#13261C" />
+          <circle cx="16" cy="16" r="3.4" fill="#FDE047" />
+        </svg>
+        <span>App Portfolio</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-desktop-only" href="./hive-defender/">Hive Defender</a>
+        <a href="#directory">Policies</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 640 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g opacity="0.22" stroke="#B8DE6F" stroke-width="1.4">
+          <polygon points="410,40 470,75 470,145 410,180 350,145 350,75" />
+          <polygon points="530,40 590,75 590,145 530,180 470,145 470,75" fill="rgba(245,158,11,0.14)" />
+          <polygon points="470,145 530,180 530,250 470,285 410,250 410,180" fill="rgba(78,148,81,0.18)" />
+          <polygon points="350,145 410,180 410,250 350,285 290,250 290,180" />
+          <polygon points="530,250 590,285 590,355 530,390 470,355 470,285" />
+          <polygon points="410,250 470,285 470,355 410,390 350,355 350,285" fill="rgba(253,224,71,0.12)" />
+        </g>
+        <path d="M260 520C320 430 430 375 640 340V520H260Z" fill="rgba(46,102,61,0.28)" />
+        <circle cx="520" cy="128" r="4" fill="#FDE047" opacity="0.7" />
+        <circle cx="380" cy="212" r="3" fill="#B8DE6F" opacity="0.65" />
+        <circle cx="496" cy="316" r="3.5" fill="#FDE047" opacity="0.55" />
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <h1 id="hero-title">Privacy policies built for offline craft</h1>
+      <p class="hero-copy">Android games and focused utility apps designed with zero ads, zero tracking SDKs, and zero account walls.</p>
+      <a class="cta-primary" href="./hive-defender/">Explore Hive Defender</a>
+    </div>
+  </section>
+
+  <main>
+    <section class="spotlight" aria-labelledby="spotlight-heading">
+      <div class="container">
+        <div class="spotlight-grid">
+          <div>
+            <h2 id="spotlight-heading">Hive Defender: Idle Bee TD</h2>
+            <p>Defend the meadow hive across endless pest waves, grow sunlit flowers, and build permanent honeycomb upgrades completely offline. Zero advertising SDKs, zero behavioral analytics, and local-only device saves.</p>
+            <p class="meta-line">Package: com.woaiyj1314.hivedefender | Optional Google Play Billing only</p>
+            <a class="spotlight-link" href="./hive-defender/">Read Hive Defender privacy policy</a>
+          </div>
+          <div class="spotlight-visual" aria-hidden="true">
+            <svg viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="hexGold" x1="40" y1="30" x2="240" y2="250" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FDE047" />
+                  <stop offset="52%" stop-color="#F59E0B" />
+                  <stop offset="100%" stop-color="#B45309" />
+                </linearGradient>
+                <linearGradient id="canopyBg" x1="20" y1="20" x2="260" y2="260" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#2E663D" />
+                  <stop offset="100%" stop-color="#13261C" />
+                </linearGradient>
+              </defs>
+              <rect x="8" y="8" width="264" height="264" rx="44" fill="url(#canopyBg)" />
+              <polygon points="140,36 224,84 224,180 140,228 56,180 56,84" fill="url(#hexGold)" stroke="#13261C" stroke-width="6" />
+              <polygon points="140,56 206,94 206,170 140,208 74,170 74,94" fill="#F59E0B" stroke="#13261C" stroke-width="4" />
+              <!-- Translucent wings -->
+              <ellipse cx="96" cy="118" rx="34" ry="18" transform="rotate(-24 96 118)" fill="#FFFDF7" fill-opacity="0.9" stroke="#13261C" stroke-width="4" />
+              <ellipse cx="184" cy="118" rx="34" ry="18" transform="rotate(24 184 118)" fill="#FFFDF7" fill-opacity="0.9" stroke="#13261C" stroke-width="4" />
+              <!-- Bee abdomen & thorax -->
+              <ellipse cx="140" cy="146" rx="28" ry="38" fill="#FDE047" stroke="#13261C" stroke-width="4.5" />
+              <path d="M114 140H166M115 156H165M122 170H158" stroke="#13261C" stroke-width="7.5" stroke-linecap="round" />
+              <circle cx="140" cy="102" r="20" fill="#13261C" />
+              <path d="M130 85C124 72 114 68 106 72M150 85C156 72 166 68 174 72" stroke="#13261C" stroke-width="3.5" stroke-linecap="round" />
+              <circle cx="106" cy="72" r="3.5" fill="#FDE047" stroke="#13261C" stroke-width="2" />
+              <circle cx="174" cy="72" r="3.5" fill="#FDE047" stroke="#13261C" stroke-width="2" />
+              <polygon points="129,82 126,69 135,76 140,65 145,76 154,69 151,82" fill="#FDE047" stroke="#13261C" stroke-width="2.5" stroke-linejoin="round" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="directory" id="directory" aria-labelledby="directory-heading">
+      <div class="container">
+        <div class="directory-header">
+          <h2 id="directory-heading">All app privacy policies</h2>
+          <p>Select any app below to review its exact local storage behavior, permissions, and data deletion instructions.</p>
+        </div>
+
+        <ul class="app-list" aria-label="App Privacy Policies">
+          <li class="app-row">
+            <a class="app-link" href="./hive-defender/">
+              <div class="app-identity">
+                <h3>Hive Defender: Idle Bee TD</h3>
+                <span class="app-pkg">com.woaiyj1314.hivedefender</span>
+              </div>
+              <p class="app-desc">100% ad-free offline 2D idle tower defence game with optional Google Play Billing in-app purchases. Zero ads, zero analytics, zero tracking.</p>
+              <span class="app-arrow" aria-hidden="true">Policy &rarr;</span>
+            </a>
+          </li>
+
+          <li class="app-row">
+            <a class="app-link" href="./teleprompter/">
+              <div class="app-identity">
+                <h3>Teleprompter: No Subscription</h3>
+                <span class="app-pkg">com.woaiyj1314.teleprompter</span>
+              </div>
+              <p class="app-desc">Offline script teleprompter with 4K/1080p video recording, floating overlay, mirror rig mode, and optional one-time Pro unlock. Zero ads or analytics.</p>
+              <span class="app-arrow" aria-hidden="true">Policy &rarr;</span>
+            </a>
+          </li>
+
+          <li class="app-row">
+            <a class="app-link" href="./tvtools/">
+              <div class="app-identity">
+                <h3>TvTools: TV Button Remapper</h3>
+                <span class="app-pkg">com.woaiyj1314.tvtools</span>
+              </div>
+              <p class="app-desc">Android TV remote remapper and 10-foot Quick-Action Panel using local AccessibilityService key handling. Zero screen reading, zero ads, zero tracking.</p>
+              <span class="app-arrow" aria-hidden="true">Policy &rarr;</span>
+            </a>
+          </li>
+
+          <li class="app-row">
+            <a class="app-link" href="./serialterminal/">
+              <div class="app-identity">
+                <h3>SerialTerminal: USB &amp; BLE</h3>
+                <span class="app-pkg">com.woaiyj1314.serialterminal</span>
+              </div>
+              <p class="app-desc">100% offline freeware USB OTG, Bluetooth LE, and Classic SPP serial terminal. Zero internet permission, zero ads, zero in-app purchases.</p>
+              <span class="app-arrow" aria-hidden="true">Policy &rarr;</span>
+            </a>
+          </li>
+
+          <li class="app-row">
+            <a class="app-link" href="./shelf/">
+              <div class="app-identity">
+                <h3>Shelf: Offline Web Archiver</h3>
+                <span class="app-pkg">com.woaiyj1314.shelf</span>
+              </div>
+              <p class="app-desc">100% free local-first offline web-page archiver and reader with MHTML snapshots, full-text search, and ZIP backups. Zero accounts, zero ads, zero tracking.</p>
+              <span class="app-arrow" aria-hidden="true">Policy &rarr;</span>
+            </a>
+          </li>
+
+          <li class="app-row">
+            <a class="app-link" href="https://52191314.github.io/blind-mortar/">
+              <div class="app-identity">
+                <h3>Blind Mortar</h3>
+                <span class="app-pkg">com.woaiyj1314.blindmortar</span>
+              </div>
+              <p class="app-desc">Offline-first 3D simultaneous-turn notebook artillery strategy game. Zero ads, zero tracking.</p>
+              <span class="app-arrow" aria-hidden="true">Policy &rarr;</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-inner">
+      <p>Support &amp; Privacy Inquiries: <a href="mailto:xianspired@gmail.com">xianspired@gmail.com</a></p>
+      <p>Last updated: December 17, 2026</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var header = document.getElementById("site-header");
+      if (!header) return;
+      function updateHeader() {
+        if (window.scrollY > 24) {
+          header.classList.add("is-scrolled");
+        } else {
+          header.classList.remove("is-scrolled");
+        }
+      }
+      updateHeader();
+      window.addEventListener("scroll", updateHeader, { passive: true });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hive Defender: Idle Bee TD Privacy Policy</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='16,2 28,9 28,23 16,30 4,23 4,9' fill='%23F59E0B'/%3E%3Cpolygon points='16,7 23.5,11.3 23.5,20.7 16,25 8.5,20.7 8.5,11.3' fill='%2313261C'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%23FDE047'/%3E%3C/svg%3E">
+  <meta name="description" content="Official privacy policy and Google Play Data Safety disclosure for Hive Defender: Idle Bee TD (com.woaiyj1314.hivedefender). 100% ad-free, offline-first, zero tracking.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink-canopy: #13261C;
+      --ink-surface: #1B3527;
+      --ink-raised: #244433;
+      --meadow-mid: #2E663D;
+      --meadow-sun: #4E9451;
+      --clover-light: #B8DE6F;
+      --honey-gold: #F59E0B;
+      --honey-bright: #FDE047;
+      --honey-deep: #B45309;
+      --cream-on-dark: #FFFDF7;
+      --mint-on-dark: #C4D7CB;
+
+      --page-bg: #FAFDFB;
+      --surface-subtle: #F0F6F2;
+      --token-bg: #E7F1EB;
+      --text-primary: #13261C;
+      --text-muted: #3A5446;
+      --divider: #D6E3DB;
+      --link-emerald: #1D5A37;
+      --link-hover: #133F26;
+
+      --font-display: "Fraunces", Georgia, serif;
+      --font-body: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+      /* Strict 3-size body scale (hero H1 and navbar wordmark exempt) */
+      --text-heading: 1.5rem;
+      --text-body: 1rem;
+      --text-sm: 0.875rem;
+
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --max-w: 1120px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: var(--text-body);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.65;
+      color: var(--text-primary);
+      background-color: var(--page-bg);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--link-emerald);
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 3px;
+      transition: color 180ms var(--ease-out);
+    }
+
+    a:hover {
+      color: var(--link-hover);
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--honey-gold);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    /* Single-line compact navigation bleeding cleanly over hero */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 40;
+      background-color: transparent;
+      border-bottom: 1px solid transparent;
+      transition: background-color 200ms var(--ease-out), border-color 200ms var(--ease-out);
+    }
+
+    .site-header.is-scrolled {
+      background-color: rgba(19, 38, 28, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom-color: rgba(196, 215, 203, 0.16);
+    }
+
+    .header-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand-wordmark {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--cream-on-dark);
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand-wordmark:hover {
+      color: var(--honey-bright);
+    }
+
+    .brand-mark {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      white-space: nowrap;
+    }
+
+    .site-nav a {
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--mint-on-dark);
+      text-decoration: none;
+      transition: color 180ms var(--ease-out);
+    }
+
+    .site-nav a:hover {
+      color: var(--cream-on-dark);
+    }
+
+    /* Full-bleed Sunlit Botanical Apiculture hero (bleeds to y = 0, no 50/50 split) */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 84% 26%, rgba(184, 222, 111, 0.22), transparent 44%),
+        radial-gradient(circle at 74% 58%, rgba(245, 158, 11, 0.18), transparent 45%),
+        linear-gradient(128deg, var(--ink-canopy) 0%, var(--ink-surface) 52%, var(--meadow-mid) 100%);
+      color: var(--cream-on-dark);
+      padding: 128px 24px 80px;
+    }
+
+    .hero-backdrop {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .hero-backdrop svg {
+      position: absolute;
+      right: -2%;
+      top: 50%;
+      transform: translateY(-50%);
+      width: min(560px, 60vw);
+      height: auto;
+      opacity: 0.9;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.5rem, 5.8vw, 4.4rem);
+      font-weight: 700;
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+      margin: 0 0 18px;
+      max-width: 15ch;
+      color: var(--cream-on-dark);
+    }
+
+    .hero-copy {
+      font-size: var(--text-body);
+      color: var(--mint-on-dark);
+      max-width: 54ch;
+      margin: 0 0 30px;
+    }
+
+    .cta-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 24px;
+      background-color: var(--honey-gold);
+      color: var(--ink-canopy);
+      font-size: var(--text-body);
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background-color 180ms var(--ease-out), transform 180ms var(--ease-out);
+    }
+
+    .cta-primary:hover {
+      background-color: var(--honey-bright);
+      color: var(--ink-canopy);
+      transform: translateY(-1px);
+    }
+
+    /* Main reading layout: sticky plain TOC + focused 65ch document column */
+    .policy-shell {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 64px 24px 88px;
+      display: grid;
+      grid-template-columns: 230px minmax(0, 1fr);
+      gap: 56px;
+      align-items: start;
+    }
+
+    .toc {
+      position: sticky;
+      top: 84px;
+    }
+
+    .toc-title {
+      font-family: var(--font-display);
+      font-size: var(--text-body);
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 0 0 14px;
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-left: 1px solid var(--divider);
+    }
+
+    .toc-list li {
+      margin: 0;
+    }
+
+    .toc-list a {
+      display: block;
+      padding: 7px 0 7px 14px;
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--text-muted);
+      text-decoration: none;
+      border-left: 2px solid transparent;
+      margin-left: -1px;
+      transition: color 180ms var(--ease-out), border-color 180ms var(--ease-out);
+    }
+
+    .toc-list a:hover {
+      color: var(--text-primary);
+      border-left-color: var(--meadow-mid);
+    }
+
+    .policy-article {
+      min-width: 0;
+      max-width: 65ch;
+    }
+
+    .policy-section {
+      padding: 36px 0;
+      border-top: 1px solid var(--divider);
+      scroll-margin-top: 84px;
+    }
+
+    .policy-section:first-child {
+      padding-top: 0;
+      border-top: none;
+    }
+
+    .policy-article h2 {
+      font-family: var(--font-display);
+      font-size: var(--text-heading);
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin: 0 0 14px;
+      color: var(--text-primary);
+    }
+
+    .policy-article p {
+      margin: 0 0 16px;
+      font-size: var(--text-body);
+      color: var(--text-primary);
+    }
+
+    .policy-article p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-article ul {
+      margin: 0 0 16px;
+      padding-left: 22px;
+      font-size: var(--text-body);
+    }
+
+    .policy-article ul:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-article li {
+      margin-bottom: 10px;
+    }
+
+    .policy-article li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Keep within strict 2-font discipline (tabular-nums body font, no 3rd monospace family) */
+    code {
+      font-family: var(--font-body);
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+      font-size: var(--text-sm);
+      background-color: var(--token-bg);
+      color: var(--text-primary);
+      padding: 2px 7px;
+      border-radius: 4px;
+      word-break: break-word;
+    }
+
+    /* Clean 2-column Google Play Data Safety summary table */
+    .safety-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 18px;
+      font-size: var(--text-sm);
+    }
+
+    .safety-table th,
+    .safety-table td {
+      text-align: left;
+      padding: 13px 12px 13px 0;
+      border-bottom: 1px solid var(--divider);
+      vertical-align: top;
+    }
+
+    .safety-table th {
+      font-weight: 600;
+      color: var(--text-muted);
+      width: 44%;
+    }
+
+    .safety-table td {
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .safety-table tr:first-child th,
+    .safety-table tr:first-child td {
+      border-top: 1px solid var(--divider);
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--ink-canopy);
+      color: var(--mint-on-dark);
+      padding: 48px 24px;
+      font-size: var(--text-sm);
+    }
+
+    .footer-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px 32px;
+    }
+
+    .site-footer p {
+      margin: 0;
+    }
+
+    .site-footer a {
+      color: var(--honey-bright);
+    }
+
+    .site-footer a:hover {
+      color: var(--cream-on-dark);
+    }
+
+    @media (max-width: 900px) {
+      .policy-shell {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding: 44px 24px 68px;
+      }
+
+      .toc {
+        position: static;
+        padding-bottom: 24px;
+        border-bottom: 1px solid var(--divider);
+      }
+
+      .toc-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 18px;
+        border-left: none;
+      }
+
+      .toc-list a {
+        padding: 4px 0;
+        border-left: none;
+        margin-left: 0;
+        color: var(--link-emerald);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .header-inner {
+        padding: 14px 16px;
+        gap: 10px;
+      }
+
+      .brand-wordmark {
+        font-size: 1.05rem;
+        gap: 8px;
+      }
+
+      .site-nav {
+        gap: 12px;
+      }
+
+      .hero {
+        padding: 108px 18px 64px;
+      }
+
+      .hero-backdrop svg {
+        width: 320px;
+        opacity: 0.34;
+        right: -40px;
+      }
+
+      .policy-shell {
+        padding: 36px 18px 60px;
+      }
+
+      .safety-table th,
+      .safety-table td {
+        display: block;
+        width: 100%;
+        padding: 6px 0;
+        border-bottom: none;
+      }
+
+      .safety-table th {
+        padding-top: 12px;
+      }
+
+      .safety-table td {
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--divider);
+      }
+
+      .site-footer {
+        padding: 36px 18px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand-wordmark" href="./">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <polygon points="16,2 28,9 28,23 16,30 4,23 4,9" fill="#F59E0B" stroke="#FDE047" stroke-width="1.5" />
+          <polygon points="16,7 23.5,11.3 23.5,20.7 16,25 8.5,20.7 8.5,11.3" fill="#13261C" />
+          <circle cx="16" cy="16" r="3.4" fill="#FDE047" />
+        </svg>
+        <span>Hive Defender</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../">All apps</a>
+        <a href="#data-safety">Safety</a>
+        <a href="#data-deletion">Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="page-title">
+    <div class="hero-backdrop" aria-hidden="true">
+      <svg viewBox="0 0 540 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g opacity="0.24" stroke="#B8DE6F" stroke-width="1.5">
+          <polygon points="340,36 404,73 404,147 340,184 276,147 276,73" />
+          <polygon points="468,36 532,73 532,147 468,184 404,147 404,73" fill="rgba(245,158,11,0.16)" />
+          <polygon points="404,147 468,184 468,258 404,295 340,258 340,184" fill="rgba(253,224,71,0.14)" />
+          <polygon points="276,147 340,184 340,258 276,295 212,258 212,184" />
+          <polygon points="340,258 404,295 404,369 340,406 276,369 276,295" />
+        </g>
+        <g transform="translate(334 152)">
+          <polygon points="70,0 130,35 130,105 70,140 10,105 10,35" fill="rgba(245,158,11,0.22)" stroke="#FDE047" stroke-opacity="0.55" stroke-width="2" />
+          <circle cx="70" cy="70" r="18" fill="#FDE047" fill-opacity="0.3" />
+        </g>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <h1 id="page-title">Hive Defender privacy policy</h1>
+      <p class="hero-copy">Defend the meadow hive completely offline with zero ads, zero tracking SDKs, and private on-device saves.</p>
+      <a class="cta-primary" href="#data-deletion">Data deletion instructions</a>
+    </div>
+  </section>
+
+  <main class="policy-shell">
+    <aside class="toc" aria-label="On this page">
+      <p class="toc-title">On this page</p>
+      <ul class="toc-list">
+        <li><a href="#data-safety">Data safety summary</a></li>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#not-collected">Information we do not collect</a></li>
+        <li><a href="#local-storage">Local data on your device</a></li>
+        <li><a href="#billing">Optional Google Play Billing</a></li>
+        <li><a href="#children">Children's privacy</a></li>
+        <li><a href="#data-deletion">Data deletion</a></li>
+        <li><a href="#changes">Changes to this policy</a></li>
+      </ul>
+    </aside>
+
+    <article class="policy-article">
+      <section class="policy-section" id="data-safety">
+        <h2>Data safety summary</h2>
+        <p><strong>Hive Defender: Idle Bee TD</strong> is engineered so your gameplay stays private on your device. Below is our exact Google Play Data Safety summary.</p>
+        <table class="safety-table">
+          <tbody>
+            <tr>
+              <th scope="row">Effective date</th>
+              <td>December 17, 2026</td>
+            </tr>
+            <tr>
+              <th scope="row">Application package</th>
+              <td><code>com.woaiyj1314.hivedefender</code></td>
+            </tr>
+            <tr>
+              <th scope="row">Privacy contact</th>
+              <td><a href="mailto:xianspired@gmail.com">xianspired@gmail.com</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Personal data collected</th>
+              <td>None</td>
+            </tr>
+            <tr>
+              <th scope="row">Data shared with third parties</th>
+              <td>None</td>
+            </tr>
+            <tr>
+              <th scope="row">Advertising SDKs</th>
+              <td>None (100% ad-free)</td>
+            </tr>
+            <tr>
+              <th scope="row">Analytics or telemetry</th>
+              <td>None</td>
+            </tr>
+            <tr>
+              <th scope="row">Game save location</th>
+              <td>Private on-device storage only</td>
+            </tr>
+            <tr>
+              <th scope="row">Optional in-app purchases</th>
+              <td>Processed exclusively by Google Play Billing</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="policy-section" id="overview">
+        <h2>Overview</h2>
+        <p><strong>Hive Defender: Idle Bee TD</strong> is a 100% ad-free, offline-first 2D idle tower defence game. We do not collect, transmit to developer servers, sell, or share any personal data.</p>
+      </section>
+
+      <section class="policy-section" id="not-collected">
+        <h2>Information we do not collect</h2>
+        <ul>
+          <li>No account login, personal identifiers (name, email, phone number), or contact lists.</li>
+          <li>No Advertising ID (AAID), device identifiers, or approximate or precise location data.</li>
+          <li><strong>Zero advertisements:</strong> Hive Defender contains no ad networks, no AdMob SDK, no interstitials, and no rewarded ad tracking.</li>
+          <li><strong>Zero analytics or tracking SDKs:</strong> No behavioral profiling, telemetry, or third-party data brokers.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section" id="local-storage">
+        <h2>Local data stored on your device</h2>
+        <p>Game progression, turret upgrades, garden plots, Swarm Split hives, offline earnings timestamps, and audio and accessibility preferences are saved exclusively inside your device's private application storage (<code>user://save.json</code> and rolling backup <code>user://save.json.bak</code>). These files never leave your device unless you use your operating system's backup tools.</p>
+      </section>
+
+      <section class="policy-section" id="billing">
+        <h2>Optional in-app purchases via Google Play Billing</h2>
+        <p>Hive Defender offers optional in-app purchases (<code>royal_hive_unlock</code>, <code>starter_pack</code>, <code>pollen_jar</code>, <code>pollen_bucket</code>, and <code>pollen_barrel</code>) processed exclusively through <strong>Google Play Billing</strong> (Google LLC):</p>
+        <ul>
+          <li>All payment credentials, billing details, and transaction verification are handled directly by Google Play.</li>
+          <li>We never see or store credit card numbers, payment methods, or Google account credentials.</li>
+          <li>The game queries Google Play Billing on-device solely to display localized prices, fulfill purchases you initiate, and support <strong>Restore Purchases</strong>.</li>
+          <li>Google LLC processes purchase transactions under the <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section" id="children">
+        <h2>Children's privacy</h2>
+        <p>Because Hive Defender does not collect personal data from users of any age and includes zero advertising SDKs, it does not knowingly collect personal information from children under 13 (or the applicable consent age in your jurisdiction).</p>
+      </section>
+
+      <section class="policy-section" id="data-deletion">
+        <h2>Data deletion</h2>
+        <p>You can permanently delete all locally stored game data at any time:</p>
+        <ul>
+          <li>In-app: Open <strong>Settings &rarr; Reset Save</strong> and confirm to immediately wipe <code>save.json</code> and <code>save.json.bak</code>.</li>
+          <li>Device settings: Go to <strong>Android Settings &rarr; Apps &rarr; Hive Defender &rarr; Storage &rarr; Clear storage</strong>, or uninstall the app.</li>
+        </ul>
+        <p>For privacy inquiries, email <a href="mailto:xianspired@gmail.com">xianspired@gmail.com</a>.</p>
+      </section>
+
+      <section class="policy-section" id="changes">
+        <h2>Changes to this policy</h2>
+        <p>If future updates introduce online features or change data handling, we will update this Privacy Policy and the Google Play Data Safety declaration before releasing the update.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Hive Defender: Idle Bee TD | <a href="../">All App Privacy Policies</a></p>
+      <p>Privacy Inquiries: <a href="mailto:xianspired@gmail.com">xianspired@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var header = document.getElementById("site-header");
+      if (!header) return;
+      function updateHeader() {
+        if (window.scrollY > 24) {
+          header.classList.add("is-scrolled");
+        } else {
+          header.classList.remove("is-scrolled");
+        }
+      }
+      updateHeader();
+      window.addEventListener("scroll", updateHeader, { passive: true });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — SerialTerminal: USB &amp; BLE</title>
+  <style>
+    :root { color-scheme: light; --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --border: #e2e8f0; --accent: #2563eb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    main { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+    article { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 28px 30px; }
+    h1 { margin: 0 0 8px; font-size: 1.75rem; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 22px; }
+    h2 { font-size: 1.15rem; margin: 24px 0 8px; padding-top: 12px; border-top: 1px solid var(--border); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    code { background: #f1f5f9; padding: 2px 5px; border-radius: 4px; font-size: 0.9em; }
+    a { color: var(--accent); }
+    .nav { margin-bottom: 16px; font-size: 0.92rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="nav"><a href="../">&larr; All App Privacy Policies</a></div>
+    <article>
+      <h1>Privacy Policy — SerialTerminal: USB &amp; BLE</h1>
+      <p class="meta">
+        <strong>Effective Date:</strong> December 17, 2026 &middot;
+        <strong>Package:</strong> <code>com.woaiyj1314.serialterminal</code> &middot;
+        <strong>Contact:</strong> <a href="mailto:xianspired@gmail.com">xianspired@gmail.com</a>
+      </p>
+
+      <h2>1. Overview — 100% Offline Freeware</h2>
+      <p><strong>SerialTerminal: USB &amp; BLE</strong> is a completely offline, ad-free, freeware serial console for embedded developers, makers, and engineers. The app does <strong>not</strong> request Android's <code>INTERNET</code> permission, contains zero advertisements, contains zero in-app purchases, and collects zero personal data.</p>
+
+      <h2>2. Information We Do Not Collect</h2>
+      <ul>
+        <li>No personal identifiers, user accounts, emails, or device identifiers.</li>
+        <li>No location data, GPS coordinates, or Wi-Fi/cell geolocation.</li>
+        <li>No telemetry, analytics, crash trackers, or network transmissions of any kind.</li>
+        <li>No collection or inspection of your USB, BLE, or Classic Bluetooth serial traffic.</li>
+      </ul>
+
+      <h2>3. Hardware &amp; Nearby-Device Permissions</h2>
+      <ul>
+        <li><strong>USB Host (<code>android.hardware.usb.host</code>):</strong> Used strictly to communicate directly with USB OTG serial adapters you plug in (CDC-ACM, FTDI, CP210x, CH340/CH341, PL2303).</li>
+        <li><strong>Bluetooth Nearby Devices (<code>BLUETOOTH_SCAN</code> with <code>neverForLocation</code>, <code>BLUETOOTH_CONNECT</code> on Android 12+; legacy <code>BLUETOOTH</code> / <code>BLUETOOTH_ADMIN</code> on Android 8–11):</strong> Used exclusively to scan for and connect to Bluetooth LE GATT UART and Classic SPP serial peripherals you select. SerialTerminal never infers or records your physical location from Bluetooth scans.</li>
+        <li><strong>Foreground Service (<code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code>) &amp; Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Keeps an active user-initiated hardware serial session and local file logger alive when you switch apps, with a quick Disconnect button.</li>
+      </ul>
+
+      <h2>4. Local Storage &amp; User-Initiated Exports</h2>
+      <p>Your terminal scrollback logs, connection presets, and programmable macro buttons are stored strictly on your device. Log files (<code>.log</code> / <code>.txt</code>) are only exported or shared when you explicitly tap Export or Share using Android's system file picker or share sheet.</p>
+
+      <h2>5. Children's Privacy</h2>
+      <p>SerialTerminal collects no personal information from anyone, including children under 13 (or the applicable consent age in your region).</p>
+
+      <h2 id="data-deletion">6. Data Deletion</h2>
+      <ul>
+        <li>In-app: Tap <strong>Clear</strong> to clear terminal logs or delete saved macros at any time.</li>
+        <li>Device settings: Go to <strong>Android Settings &rarr; Apps &rarr; SerialTerminal &rarr; Storage &rarr; Clear storage</strong>, or uninstall the app.</li>
+      </ul>
+      <p>Contact: <a href="mailto:xianspired@gmail.com">xianspired@gmail.com</a>.</p>
+
+      <h2>7. Changes to This Policy</h2>
+      <p>If a future version changes data practices, this page and the Google Play Data Safety section will be updated before release.</p>
+    </article>
+  </main>
+</body>
+</html>

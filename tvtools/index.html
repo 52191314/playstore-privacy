@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — TvTools: TV Button Remapper</title>
+  <style>
+    :root { color-scheme: light; --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --border: #e2e8f0; --accent: #2563eb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    main { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+    article { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 28px 30px; }
+    h1 { margin: 0 0 8px; font-size: 1.75rem; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 22px; }
+    h2 { font-size: 1.15rem; margin: 24px 0 8px; padding-top: 12px; border-top: 1px solid var(--border); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    code { background: #f1f5f9; padding: 2px 5px; border-radius: 4px; font-size: 0.9em; }
+    .callout { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; padding: 14px 16px; margin: 14px 0; }
+    a { color: var(--accent); }
+    .nav { margin-bottom: 16px; font-size: 0.92rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="nav"><a href="../">&larr; All App Privacy Policies</a></div>
+    <article>
+      <h1>Privacy Policy — TvTools: TV Button Remapper</h1>
+      <p class="meta">
+        <strong>Effective Date:</strong> December 17, 2026 &middot;
+        <strong>Package:</strong> <code>com.woaiyj1314.tvtools</code> &middot;
+        <strong>Contact:</strong> <a href="mailto:xianspired@gmail.com">xianspired@gmail.com</a>
+      </p>
+
+      <h2>1. Overview</h2>
+      <p><strong>TvTools: TV Button Remapper</strong> is an offline-first Android TV and Google TV utility. We do not collect, log remotely, sell, or share any personal data, remote button activity, or app usage history.</p>
+
+      <h2>2. AccessibilityService API Disclosure</h2>
+      <div class="callout">
+        <p style="margin:0;"><strong>Strict On-Device Use Only:</strong> TvTools uses Android's <code>AccessibilityService</code> API solely to provide its core user-initiated features after explicit prominent disclosure and consent:</p>
+      </div>
+      <ul>
+        <li><strong>Physical Remote Button Detection:</strong> Intercepts hardware <code>KeyEvent</code> presses (<code>FLAG_REQUEST_FILTER_KEY_EVENTS</code>) on your TV remote so single-press, double-press, and long-press rules can execute.</li>
+        <li><strong>Foreground App Detection (Per-App Rules):</strong> Reads only the foreground app's package name (<code>TYPE_WINDOW_STATE_CHANGED</code>) in memory so per-app button rules apply inside apps you choose.</li>
+        <li><strong>Quick-Action Panel Overlay:</strong> Uses <code>TYPE_ACCESSIBILITY_OVERLAY</code> to display the 10-foot Quick-Action Panel when triggered (TvTools does not request <code>SYSTEM_ALERT_WINDOW</code>).</li>
+        <li><strong>Zero Screen Reading:</strong> <code>canRetrieveWindowContent</code> is explicitly set to <code>false</code>. TvTools never reads screen text, UI contents, passwords, or on-screen keyboard input.</li>
+        <li><strong>Zero Off-Device Transmission:</strong> Key events and foreground package names are processed transiently in memory on your TV and are never saved to a remote server or shared with third parties.</li>
+      </ul>
+
+      <h2>3. Information We Do Not Collect</h2>
+      <ul>
+        <li>No accounts, personal identifiers, location data, or Advertising IDs.</li>
+        <li>Zero advertisements, zero analytics SDKs, and zero telemetry servers.</li>
+      </ul>
+
+      <h2>4. Local Storage &amp; Portable Backups</h2>
+      <p>Your button remapping rules, per-app profiles, timing settings, and Pro unlock state are stored locally in private app storage. JSON configuration backups are only written or read when you explicitly use the Backup &amp; Restore feature.</p>
+
+      <h2>5. Optional In-App Purchase (Google Play Billing)</h2>
+      <p>TvTools offers an optional one-time, non-consumable purchase (<code>tvtools_pro_unlock</code>) processed exclusively through <strong>Google Play Billing</strong> (Google LLC). We never see or store payment credentials. Google LLC handles purchase transactions under the <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>TvTools does not collect personal information from anyone, including children under 13 (or the applicable digital consent age in your jurisdiction).</p>
+
+      <h2 id="data-deletion">7. Data Deletion</h2>
+      <ul>
+        <li>In-app: Use <strong>Backup &amp; Restore &rarr; Reset Rules</strong> to wipe all configured button rules.</li>
+        <li>System settings: Disable TvTools in <strong>Android TV Settings &rarr; Accessibility</strong>, clear app storage, or uninstall the app to permanently remove all local preferences.</li>
+      </ul>
+      <p>Questions? Contact <a href="mailto:xianspired@gmail.com">xianspired@gmail.com</a>.</p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>Any future changes to data handling will be published on this page with an updated effective date prior to app release.</p>
+    </article>
+  </main>
+</body>
+</html>
